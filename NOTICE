@@ -1,0 +1,22 @@
+Centralis
+Copyright 2026 sasj93 (https://github.com/sasj93)
+
+Os componentes abaixo nao fazem parte da licenca deste projeto: cada um mantem a sua.
+Sao baixados pelo Gradle na compilacao, exceto o Gradle Wrapper.
+
+Apache License 2.0
+  AndroidX, Jetpack Compose, Material Components, Media3, DataStore
+  Kotlin e kotlinx.coroutines
+  Dagger / Hilt, KSP
+  OkHttp
+  Coil
+  Gradle Wrapper (gradlew, gradlew.bat, gradle/wrapper)
+
+GNU GPL 2.0 com Classpath Exception
+  desugar_jdk_libs_nio
+
+Eclipse Public License 1.0 (somente testes)
+  JUnit 4
+
+Dominio publico (somente testes)
+  org.json (JSON-java)

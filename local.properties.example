@@ -1,0 +1,4 @@
+# Copie para local.properties (ignorado pelo git).
+sdk.dir=/caminho/para/o/Android/Sdk
+# Opcional: chave PUBLICA SSH autorizada na ponte com o Termux. Vazio = nenhuma.
+termux.sshPubKey=

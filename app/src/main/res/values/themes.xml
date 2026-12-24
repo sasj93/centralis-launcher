@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Centralis" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="android:windowBackground">@color/centralis_obsidian_bg</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/centralis_rail_bg</item>
+        <item name="android:windowFullscreen">false</item>
+    </style>
+</resources>
